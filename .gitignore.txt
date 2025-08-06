@@ -1,0 +1,41 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# Virtual environments
+.venv/
+env/
+venv/
+ENV/
+
+# VS Code and IDE settings
+.vscode/
+.idea/
+
+# MacOS and Linux hidden files
+.DS_Store
+Thumbs.db
+
+# Python egg files
+*.egg
+*.egg-info/
+dist/
+build/
+
+# Logs and system files
+*.log
+
+# Data files (optional — if you don’t want to track datasets)
+*.csv
+*.tsv
+*.xlsx
+
+# Jupyter Notebook metadata (optional)
+*.nbconvert.ipynb
+
+# Environment and dependency files (optional if auto-generated)
+*.env
